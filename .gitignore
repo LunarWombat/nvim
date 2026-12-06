@@ -1,0 +1,12 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Vim/Neovim temporary files
+*.swp
+*.swo
+*~
+.netrwhist
+
+# Optional: Uncomment the line below if you do NOT want to track plugin lockfiles
+# lazy-lock.json
